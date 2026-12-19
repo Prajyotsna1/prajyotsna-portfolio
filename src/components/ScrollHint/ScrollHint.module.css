@@ -1,0 +1,65 @@
+/* Pixel pill that floats above the bottom of the screen, like the Hobbies swipe hint. */
+.hint {
+  position: fixed;
+  z-index: 60;
+  left: 50%;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  translate: -50% 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100vw - 32px);
+  padding: 10px 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font: 700 15px 'Pixelify Sans', sans-serif;
+  letter-spacing: 0.02em;
+  color: #2a1e7a;
+  background: #ffe48a;
+  border: 3px solid #2a1e7a;
+  box-shadow: 4px 4px 0 #2a1e7a;
+  cursor: pointer;
+  animation: rise 0.35s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  -webkit-tap-highlight-color: transparent;
+}
+.hint:active {
+  translate: calc(-50% + 2px) 2px;
+  box-shadow: 2px 2px 0 #2a1e7a;
+}
+.hint:focus-visible {
+  outline: 3px dashed #ffb3d9;
+  outline-offset: 4px;
+}
+
+.arrow {
+  font-size: 12px;
+  animation: bob 0.9s steps(2) infinite;
+}
+.arrow.up {
+  animation-name: bobUp;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: -50% 16px;
+  }
+}
+@keyframes bob {
+  50% {
+    transform: translateY(3px);
+  }
+}
+@keyframes bobUp {
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hint,
+  .arrow {
+    animation: none;
+  }
+}

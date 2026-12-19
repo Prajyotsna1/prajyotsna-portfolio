@@ -1,0 +1,231 @@
+.wrap {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  height: var(--nav-h);
+  padding: 0 48px;
+  pointer-events: none;
+}
+
+.nav {
+  pointer-events: auto;
+  max-width: 1240px;
+  height: var(--nav-h);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 0;
+  color: var(--cream);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  transition-property: max-width, height, margin, padding, background-color, border-color, box-shadow;
+  transition-duration: 0.45s;
+  transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.nav a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pill {
+  max-width: 900px;
+  height: 58px;
+  margin-top: 12px;
+  padding: 0 10px 0 24px;
+  background-color: rgba(42, 30, 122, 0.32);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  backdrop-filter: blur(18px) saturate(170%);
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 12px 32px rgba(20, 12, 60, 0.35);
+}
+
+.dark {
+  color: var(--navy);
+}
+
+.logo {
+  font-family: var(--font-pixel);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+.dot {
+  color: var(--pink);
+}
+
+.links {
+  display: flex;
+  gap: 34px;
+  font-size: 15px;
+}
+
+.links a {
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.links a:hover,
+.links a[aria-current='true'] {
+  border-bottom-color: currentColor;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pill .stats {
+  background: rgba(255, 255, 255, 0.14);
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+.xpbar {
+  position: relative;
+  display: inline-block;
+  width: 84px;
+  height: 10px;
+  border: 2px solid currentColor;
+}
+
+.xpbar span {
+  position: absolute;
+  left: 1px;
+  top: 1px;
+  bottom: 1px;
+  background: var(--pink);
+  transition: width 0.4s steps(5);
+}
+
+.pill .xpbar {
+  display: none;
+}
+
+.coins {
+  color: var(--coin);
+}
+
+.dark .coins {
+  color: var(--indigo);
+}
+
+/* The level badge never wraps onto two lines. */
+.stats {
+  flex: none;
+  white-space: nowrap;
+}
+
+/* Phone-only menu button (shown below 700px). */
+.menuBtn {
+  display: none;
+  flex: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  color: inherit;
+  background: rgba(255, 255, 255, 0.14);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.menuBtn:active {
+  scale: 0.94;
+}
+
+/* Tablets and phones held sideways: tighter spacing, no XP bar, so everything fits one row. */
+@media (max-width: 960px) {
+  .wrap {
+    padding: 0 16px;
+  }
+
+  .nav {
+    gap: 16px;
+  }
+
+  .links {
+    gap: 18px;
+    font-size: 14px;
+  }
+
+  .xpbar {
+    display: none;
+  }
+
+  .pill .stats {
+    padding: 8px 12px;
+  }
+}
+
+@media (max-width: 700px) {
+  .wrap {
+    padding: 0 12px;
+  }
+
+  .nav {
+    gap: 10px;
+  }
+
+  .pill {
+    padding: 0 8px 0 18px;
+  }
+
+  .logo {
+    margin-right: auto;
+    font-size: 20px;
+  }
+
+  .stats {
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .menuBtn {
+    display: grid;
+  }
+
+  /* The section links drop down under the pill when the menu is open. */
+  .links {
+    display: none;
+  }
+
+  .open .links {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px;
+    font-size: 17px;
+    background: rgba(27, 20, 82, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 16px 32px rgba(20, 12, 60, 0.45);
+  }
+
+  .open .links a {
+    padding: 12px 14px;
+    border-bottom: 0;
+    border-radius: 12px;
+  }
+
+  .open .links a[aria-current='true'] {
+    background: rgba(255, 179, 217, 0.18);
+  }
+
+  .open {
+    position: relative;
+  }
+}

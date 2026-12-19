@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home — Cartridge</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&amp;family=Inter+Tight:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+.sx-home{margin:0;background:#1b1452}
+.sx-home a{color:#fff6ee}
+.sx-home a:hover{color:#ffd1ea}
+.sx-home .sky{background:#1b1452}
+.sx-home .bgl{position:absolute;inset:0;background-position:center top;background-size:cover;background-repeat:no-repeat;image-rendering:pixelated;transition:opacity 1.8s ease}
+.sx-home .s0{background-image:url(/_blob/34c3177f95cd6f964146d97b11a93b22)}
+.sx-home .s1{background-image:url(/_blob/3346d0fc34e83bfb700536f1f3dc3b68)}
+.sx-home .s2{background-image:url(/_blob/6bc7ce9cfe281259787f729d2fd542bb)}
+.sx-home .s3{background-image:url(/_blob/96e39e19e9fb062093bed355633f3ab7)}
+.sx-home .s4{background-image:url(/_blob/9729331c7b51dc1fbb651ae171bd6d83)}
+.sx-home .s5{background-image:url(/_blob/ce659fc88f99f83bed56c26162b8de79)}
+.sx-home .s6{background-image:url(/_blob/392a6cac5238da7ab19c65e59824d08d)}
+.sx-home .s7{background-image:url(/_blob/0bc6e0928b74311c5403995995c49200)}
+.sx-home .light .hero>div:first-child,.sx-home .light .hero>div:first-child p{color:#1b1452!important;text-shadow:none!important}
+.sx-home .light .hero h1{text-shadow:0 5px 0 #fff6ee,0 10px 0 rgba(255,246,238,.5)!important}
+.sx-home .light .hero a:not(.px),.sx-home .light .nav,.sx-home .light .nav a{color:#1b1452!important}
+.sx-home .light .xpbar{border-color:#1b1452!important}
+.sx-home .chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 8px;border-radius:999px;background:rgba(27,20,82,.28);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.sx-home .light .chip{background:rgba(255,255,255,.4);border-color:rgba(27,20,82,.2)}
+.sx-home .navwrap{position:sticky;top:0;z-index:50;height:82px;padding:0 48px}
+.sx-home .nav{max-width:1240px;height:82px;margin:0 auto;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:0;border:1px solid transparent;border-radius:999px;transition:max-width .45s cubic-bezier(.2,.8,.2,1),height .45s cubic-bezier(.2,.8,.2,1),margin .45s,padding .45s,background-color .45s,border-color .45s,box-shadow .45s}
+.sx-home .nav.pill{max-width:860px;height:58px;margin-top:12px;padding:0 10px 0 24px;background-color:rgba(42,30,122,.32);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border-color:rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 12px 32px rgba(20,12,60,.35)}
+.sx-home .nav.pill .xpbar{display:none!important}
+.sx-home .nav.pill>span{background:rgba(255,255,255,.14);padding:8px 14px;border-radius:999px}
+.sx-home .px{clip-path:polygon(0 6px,6px 6px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 6px) calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 6px),0 calc(100% - 6px))}
+.sx-home .hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center}
+.sx-home .bob{animation:bob_home 1s steps(2) infinite}
+@keyframes bob_home{50%{transform:translateY(-5px)}}
+.sx-home .eyes{animation:eyes_home 3.8s steps(1) infinite}
+@keyframes eyes_home{96%{opacity:0}}
+.sx-home .blink{animation:bl_home 1.2s steps(1) infinite}
+@keyframes bl_home{50%{opacity:0}}
+.sx-home .jump{animation:jump_home .55s cubic-bezier(.3,.7,.4,1)}
+@keyframes jump_home{50%{transform:translateY(-70px)}}
+.sx-home .walkA{animation:la_home .28s steps(1) infinite}
+@keyframes la_home{50%{opacity:0}}
+.sx-home .walkB{animation:lb_home .28s steps(1) infinite}
+@keyframes lb_home{0%{opacity:0}50%{opacity:1}}
+.sx-home .hideB{opacity:0}
+.sx-home .coin{animation:spin_home .9s steps(4) infinite}
+@keyframes spin_home{25%{transform:scaleX(.55)}50%{transform:scaleX(.15)}75%{transform:scaleX(.55)}}
+.sx-home .plus{animation:plus_home 1s ease-out forwards}
+@keyframes plus_home{to{transform:translate(-50%,-40px);opacity:0}}
+.sx-home .sign{position:absolute;bottom:64px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;text-decoration:none;transition:transform .12s}
+.sx-home .sign:hover{transform:translateX(-50%) translateY(-4px)}
+.sx-home .pad{border:0;background:#3a2f5c;color:#fff;cursor:pointer;padding:0}
+.sx-home .pad:active{background:#241c3d}
+.sx-home .world:focus-visible{outline:3px dashed #fff6ee;outline-offset:-6px}
+@media (max-width:900px){.sx-home .hero{grid-template-columns:1fr;gap:40px}
+.sx-home .deck{justify-self:center!important}}
+@media (max-width:700px){.sx-home .navwrap{padding:0 12px}
+.sx-home .nav.pill{padding:0 8px 0 18px}
+.sx-home .navl{display:none!important}
+.sx-home .wrap{padding-left:20px!important;padding-right:20px!important}
+.sx-home .sign span.t{font-size:9px!important;padding:4px 5px!important}
+.sx-home .world{height:280px!important}}
+.sx-home .ice-wrap{--s:.74;width:calc(330px * var(--s));height:calc(550px * var(--s));flex:none}
+.sx-home .ice-body{position:relative;width:330px;height:550px;transform:scale(var(--s));transform-origin:top left;filter:drop-shadow(0 20px 24px rgba(27,20,82,.35))}
+.sx-home .ice-side{position:absolute;top:200px;width:8px;height:44px;background:#9a8cf2}
+.sx-home .ice-shell{position:relative;width:330px;height:550px;border-radius:34px;overflow:hidden;background:linear-gradient(160deg,rgba(214,242,252,.9),rgba(160,220,244,.8));border:2px solid rgba(120,190,230,.9);box-sizing:border-box;box-shadow:inset 0 0 0 6px rgba(255,255,255,.28),inset 10px 10px 22px rgba(255,255,255,.6),inset -14px -16px 28px rgba(70,140,200,.28)}
+.sx-home .screw{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#f4f7ff,#a9b4d0);box-shadow:inset 0 0 0 1px #8a96b8}
+.sx-home .screw::after{content:"";position:absolute;left:2px;right:2px;top:5px;height:2px;background:#7a86a8;transform:rotate(40deg)}
+.sx-home .ice-br{position:absolute;width:10px;height:10px;border:0 solid #b3a8ff;z-index:4}
+.sx-home .ice-led{display:inline-block;width:6px;height:6px;border-radius:50%;background:#7cf0b0;box-shadow:0 0 6px 2px rgba(124,240,176,.8)}
+.sx-home .ice-key{position:absolute;width:29px;height:29px;border:0;padding:0;border-radius:3px;background:linear-gradient(#b3a8ff,#9284ee);box-shadow:inset 0 -3px 0 #6a5cc8;display:flex;align-items:center;justify-content:center;font-size:11px;line-height:1;color:rgba(255,255,255,.9);cursor:pointer;transition:transform .07s}
+.sx-home .ice-ab{position:absolute;width:56px;height:56px;border-radius:50%;border:0;padding:0;background:linear-gradient(#b3a8ff,#9284ee);box-shadow:0 4px 0 #6a5cc8,inset 0 0 0 4px rgba(255,255,255,.35);color:#fff;font:700 18px 'Pixelify Sans',sans-serif;cursor:pointer;transition:transform .07s,box-shadow .07s}
+.sx-home .ice-key:hover,.sx-home .ice-ab:hover{filter:brightness(1.07)}
+.sx-home .ice-key:active{transform:translateY(2px)}
+.sx-home .ice-ab:active{transform:translateY(3px);box-shadow:0 1px 0 #6a5cc8,inset 0 0 0 4px rgba(255,255,255,.35)}
+.sx-home .ice-key:focus-visible,.sx-home .ice-ab:focus-visible{outline:2px dashed #fff6ee;outline-offset:3px}
+.sx-home .ice-scr .jump,.sx-home .ice-body .jump{animation:icej_home .55s cubic-bezier(.3,.7,.4,1)}
+@keyframes icej_home{50%{transform:translateY(-58px)}}
+@media (max-width:900px){.sx-home .ice-wrap{--s:.64}}
+@media (max-width:360px){.sx-home .ice-wrap{--s:.56}}
+@media (prefers-reduced-motion:reduce){.sx-home *{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div class="sx sx-home">
+<div class="sky {{ themeCls }}" style="position:relative;color:#fff6ee;font-family:'Inter Tight',sans-serif;overflow:clip">
+<div aria-hidden="true" style="position:absolute;inset:0;z-index:0;overflow:hidden"><sc-for list="{{ skies }}" as="k" hint-placeholder-count="8"><div class="bgl {{ k.cls }}" style="opacity:{{ k.op }}"></div></sc-for></div>
+<div class="navwrap"><header class="{{ navCls }}">
+<a href="#" style="font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:22px;text-decoration:none;letter-spacing:.5px">prajyotsna<span style="color:#ffb3d9">.</span></a>
+<nav class="navl" aria-label="Sections" style="display:flex;gap:34px;font-size:15px"><a href="#about" style="text-decoration:none">About</a><a href="#work" style="text-decoration:none">Work</a><a href="#experience" style="text-decoration:none">Experience</a><a href="#contact" style="text-decoration:none">Contact</a></nav>
+<span style="display:flex;align-items:center;gap:12px;font-family:'IBM Plex Mono',monospace;font-size:13px">
+<span>LVL {{ lvl }}</span>
+<span class="xpbar" style="width:84px;height:10px;border:2px solid #fff6ee;position:relative;display:inline-block" aria-label="Experience points"><span style="position:absolute;left:1px;top:1px;bottom:1px;background:#ffb3d9;transition:width .4s steps(5);width:{{ xpW }}"></span></span>
+<span style="color:#ffe48a">◆ {{ got }}/5</span>
+</span>
+</header></div>
+<div class="wrap" style="position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 48px">
+
+
+<section class="hero" style="padding:56px 0 36px">
+<div style="text-shadow:0 2px 0 rgba(27,20,82,.55)">
+
+<p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#e7defe">Player 01 &nbsp;/&nbsp; IT engineer &nbsp;/&nbsp; Class of 2027</p>
+<h1 style="margin:22px 0 0;font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:clamp(52px,7.6vw,112px);line-height:.92;letter-spacing:-0.01em;text-shadow:0 5px 0 #3b2a9a,0 10px 0 rgba(27,20,82,.5)">Prajyotsna</h1>
+<p style="margin:30px 0 0;max-width:34ch;font-size:clamp(18px,1.6vw,22px);line-height:1.5;color:#fbf3ff">I build fraud-detection tools for people who are new to the internet, test frameworks that make releases calmer, and websites at Lytus Digital. Off-screen, I write poems.</p>
+<div style="display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin-top:38px;text-shadow:none">
+<a class="px" href="#work" style="display:inline-flex;align-items:center;gap:14px;background:#fff6ee;color:#2a1e7a;text-decoration:none;font-weight:600;font-size:16px;padding:16px 26px">See my work <span style="font-family:'Pixelify Sans',sans-serif">→</span></a>
+<a href="#contact" style="font-size:16px;text-underline-offset:5px">Say hello</a>
+</div>
+</div>
+
+<div class="deck" style="width:100%;max-width:300px;justify-self:end;display:flex;flex-direction:column;align-items:center">
+<div class="ice-wrap"><div class="ice-body">
+<span aria-hidden="true" class="ice-side" style="left:-6px;border-radius:4px 0 0 4px"></span><span aria-hidden="true" class="ice-side" style="right:-6px;border-radius:0 4px 4px 0"></span>
+<div class="ice-shell">
+<svg aria-hidden="true" width="330" height="550" viewBox="0 0 330 550" style="position:absolute;inset:0" fill="none" stroke="rgba(70,140,190,.45)" stroke-width="1.4"><path d="M40 330 V300 H120"></path><path d="M60 470 V500 H150 V520"></path><path d="M280 330 V310 H210"></path><path d="M250 470 L230 450 H190"></path><path d="M90 520 H40 V480"></path><path d="M300 420 H320"></path><path d="M14 420 H30 V380"></path><path d="M200 500 H250 V480"></path><g fill="rgba(70,140,190,.55)" stroke="none"><circle cx="40" cy="330" r="3"></circle><circle cx="120" cy="300" r="3"></circle><circle cx="60" cy="470" r="3"></circle><circle cx="150" cy="520" r="3"></circle><circle cx="280" cy="330" r="3"></circle><circle cx="210" cy="310" r="3"></circle><circle cx="250" cy="470" r="3"></circle><circle cx="190" cy="450" r="3"></circle><circle cx="90" cy="520" r="3"></circle><circle cx="40" cy="480" r="3"></circle><circle cx="300" cy="420" r="3"></circle><circle cx="320" cy="420" r="3"></circle><circle cx="14" cy="420" r="3"></circle><circle cx="30" cy="380" r="3"></circle><circle cx="200" cy="500" r="3"></circle><circle cx="250" cy="480" r="3"></circle></g></svg>
+<span aria-hidden="true" style="position:absolute;left:262px;top:500px;width:26px;height:18px;border-radius:2px;background:rgba(60,110,160,.35);box-shadow:inset 0 0 0 1px rgba(60,110,160,.5)"></span><span aria-hidden="true" style="position:absolute;left:150px;top:478px;width:22px;height:16px;border-radius:2px;background:rgba(60,110,160,.3);box-shadow:inset 0 0 0 1px rgba(60,110,160,.45)"></span>
+<span aria-hidden="true" class="screw" style="left:12px;top:12px"></span><span aria-hidden="true" class="screw" style="left:306px;top:12px"></span><span aria-hidden="true" class="screw" style="left:12px;top:520px"></span><span aria-hidden="true" class="screw" style="left:306px;top:520px"></span><span aria-hidden="true" class="screw" style="left:160px;top:300px"></span>
+<div aria-hidden="true" style="position:absolute;left:95px;top:14px;width:140px;height:26px;border-radius:6px;background:rgba(205,225,255,.55);box-shadow:inset 0 0 0 2px rgba(150,170,240,.8)"><span style="position:absolute;inset:6px 14px;border-radius:3px;box-shadow:inset 0 0 0 1px rgba(150,170,240,.8)"></span></div>
+<div style="position:absolute;left:20px;right:20px;top:54px;height:250px;border-radius:22px;background:#151a2a;box-shadow:inset 0 0 0 3px #2a3150,0 2px 0 rgba(255,255,255,.7)">
+<div style="position:absolute;left:14px;right:14px;top:14px;bottom:30px;border-radius:8px;overflow:hidden;box-shadow:0 0 0 3px #5a6aa8;background:#1d2a5c">
+<div aria-hidden="true" style="position:absolute;inset:0"><sc-for list="{{ skies }}" as="k" hint-placeholder-count="8"><div class="bgl {{ k.cls }}" style="opacity:{{ k.op }};background-position:center 75%"></div></sc-for></div>
+<div style="position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;z-index:2"><div class="{{ jumpCls }}"><div class="bob"><svg width="56" height="84" viewBox="0 0 16 24" shape-rendering="crispEdges" role="img" aria-label="Pixel Prajyotsna" style="display:block;transform:scaleX({{ face }})">
+<sc-for list="{{ px }}" as="p" hint-placeholder-count="200"><rect x="{{ p.x }}" y="{{ p.y }}" width="1.04" height="1.04" fill="{{ p.c }}"></rect></sc-for>
+<g class="{{ legA }}"><sc-for list="{{ legsA }}" as="p" hint-placeholder-count="20"><rect x="{{ p.x }}" y="{{ p.y }}" width="1.04" height="1.04" fill="{{ p.c }}"></rect></sc-for></g>
+<g class="{{ legB }}"><sc-for list="{{ legsB }}" as="p" hint-placeholder-count="20"><rect x="{{ p.x }}" y="{{ p.y }}" width="1.04" height="1.04" fill="{{ p.c }}"></rect></sc-for></g>
+<g class="eyes"><sc-for list="{{ eyes }}" as="p" hint-placeholder-count="4"><rect x="{{ p.x }}" y="{{ p.y }}" width="1.04" height="1.04" fill="{{ p.c }}"></rect></sc-for></g>
+</svg></div></div></div>
+<span aria-hidden="true" style="position:absolute;left:50%;bottom:12px;width:44px;height:7px;margin-left:-22px;border-radius:50%;background:rgba(20,12,60,.3);z-index:1"></span>
+<span aria-hidden="true" style="position:absolute;inset:0;z-index:3;pointer-events:none;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.12) 2px 3px)"></span>
+<i aria-hidden="true" class="ice-br" style="left:6px;top:6px;border-left-width:2px;border-top-width:2px"></i><i aria-hidden="true" class="ice-br" style="right:6px;top:6px;border-right-width:2px;border-top-width:2px"></i><i aria-hidden="true" class="ice-br" style="left:6px;bottom:6px;border-left-width:2px;border-bottom-width:2px"></i><i aria-hidden="true" class="ice-br" style="right:6px;bottom:6px;border-right-width:2px;border-bottom-width:2px"></i>
+</div>
+<div style="position:absolute;left:18px;right:18px;bottom:9px;display:flex;justify-content:space-between;align-items:center;font:500 8px 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#8f9ad0"><span style="display:flex;align-items:center;gap:6px"><span class="ice-led" aria-hidden="true"></span>CLEAR · PJ-27</span><span aria-hidden="true" style="display:inline-flex;gap:2px;padding:2px;border:1px solid #8f9ad0;border-radius:2px"><i style="display:block;width:4px;height:6px;background:#8f9ad0"></i><i style="display:block;width:4px;height:6px;background:#8f9ad0"></i><i style="display:block;width:4px;height:6px;background:#8f9ad0"></i></span></div>
+</div>
+<div style="position:absolute;left:22px;top:340px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.35);box-shadow:inset 0 0 0 2px rgba(150,170,240,.55);display:flex;align-items:center;justify-content:center"><div style="position:relative;width:87px;height:87px"><button type="button" class="ice-key" onClick="{{ up }}" aria-label="Jump" style="left:29px;top:0px">▲</button><button type="button" class="ice-key" onClick="{{ left }}" aria-label="Walk left" style="left:0px;top:29px">◀</button><button type="button" class="ice-key" onClick="{{ right }}" aria-label="Walk right" style="left:58px;top:29px">▶</button><button type="button" class="ice-key" onClick="{{ down }}" aria-label="Open the nearest section" style="left:29px;top:58px">▼</button><span aria-hidden="true" style="position:absolute;left:28px;top:28px;width:31px;height:31px;background:linear-gradient(#b3a8ff,#9284ee);box-shadow:inset 0 -3px 0 #6a5cc8"></span><span aria-hidden="true" style="position:absolute;left:38px;top:37px;width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(0,0,0,.22),rgba(255,255,255,.15))"></span></div></div>
+<span aria-hidden="true" style="position:absolute;left:150px;top:382px;font-size:18px;line-height:1;color:#9a8cf2">✦</span>
+<div aria-hidden="true" style="position:absolute;left:142px;top:414px;width:36px;height:24px;background-image:radial-gradient(#4a5a86 1.4px,transparent 1.6px);background-size:6px 6px"></div>
+<button type="button" class="ice-ab" onClick="{{ up }}" aria-label="A: jump" style="left:250px;top:336px">A</button>
+<button type="button" class="ice-ab" onClick="{{ enter }}" aria-label="B: open the nearest section" style="left:196px;top:372px">B</button>
+<div aria-hidden="true" style="position:absolute;left:0;right:0;top:470px;display:flex;justify-content:center;gap:26px;font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#4a5a86"><span>A · JUMP</span><span>B · ENTER</span></div>
+</div></div></div>
+<p style="margin:12px 0 0;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;color:#fff6ee;text-shadow:0 1px 0 rgba(27,20,82,.6)">◀ ▶ WALK, ▲ JUMP, ▼ ENTER</p>
+</div>
+</section>
+</div>
+
+<div class="world" ref="{{ setWorld }}" tabIndex="0" onKeyDown="{{ key }}" onClick="{{ clickWorld }}" aria-label="Play area. Left and right arrows walk, space jumps, enter opens the nearest sign." style="position:relative;z-index:1;height:326px;cursor:pointer">
+<p style="position:absolute;left:50%;top:6px;transform:translateX(-50%);margin:0;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:#5a3a7a;white-space:nowrap">CLICK TO WALK · GRAB THE COINS</p>
+
+<a class="sign" ref="{{ setS0 }}" href="#about" style="left:20%" onMouseEnter="{{ near0 }}"><span class="t" style="background:#fff6ee;color:#2a1e7a;border:3px solid #2a1e7a;padding:6px 10px;font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em">ABOUT</span><span style="width:6px;height:42px;background:#2a1e7a"></span></a>
+<a class="sign" ref="{{ setS1 }}" href="#work" style="left:41%" onMouseEnter="{{ near1 }}"><span class="t" style="background:#fff6ee;color:#2a1e7a;border:3px solid #2a1e7a;padding:6px 10px;font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em">WORK</span><span style="width:6px;height:42px;background:#2a1e7a"></span></a>
+<a class="sign" ref="{{ setS2 }}" href="#experience" style="left:62%" onMouseEnter="{{ near2 }}"><span class="t" style="background:#fff6ee;color:#2a1e7a;border:3px solid #2a1e7a;padding:6px 10px;font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em">EXPERIENCE</span><span style="width:6px;height:42px;background:#2a1e7a"></span></a>
+<a class="sign" ref="{{ setS3 }}" href="#contact" style="left:83%" onMouseEnter="{{ near3 }}"><span class="t" style="background:#ffb3d9;color:#2a1e7a;border:3px solid #2a1e7a;padding:6px 10px;font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em">CONTACT</span><span style="width:6px;height:42px;background:#2a1e7a"></span></a>
+
+<sc-for list="{{ coins }}" as="c" hint-placeholder-count="5">
+<sc-if value="{{ c.show }}" hint-placeholder-val="{{ true }}">
+<button type="button" aria-label="Coin" onClick="{{ c.grab }}" style="position:absolute;left:{{ c.x }}%;bottom:{{ c.y }}px;width:44px;height:44px;margin-left:-22px;background:none;border:0;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center">
+<svg class="coin" width="26" height="26" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path fill="#e8a33a" d="M2 0h4v1h1v1h1v4h-1v1h-1v1h-4v-1h-1v-1h-1v-4h1v-1h1z"></path><path fill="#ffe48a" d="M3 2h2v4h-2z"></path></svg>
+</button>
+</sc-if>
+<sc-if value="{{ c.pop }}" hint-placeholder-val="{{ false }}"><span class="plus" style="position:absolute;left:{{ c.x }}%;bottom:{{ c.y }}px;transform:translateX(-50%);font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:16px;color:#fff6ee;text-shadow:0 2px 0 #2a1e7a;pointer-events:none">+20</span></sc-if>
+</sc-for>
+
+<div style="position:absolute;bottom:64px;left:{{ cx }}%;transform:translateX(-50%);transition:left {{ dur }}s linear;z-index:4;pointer-events:none">
+<div style="position:absolute;bottom:104px;{{ bubPos }};width:max-content;max-width:240px;background:#fff6ee;color:#2a1e7a;border:3px solid #2a1e7a;padding:7px 11px;font-size:14px;line-height:1.3;font-weight:500">{{ bubble }}</div>
+<div class="{{ jumpCls }}"><div class="{{ bobCls }}" style="transform:scaleX({{ face }})">
+<svg width="64" height="96" viewBox="0 0 16 24" shape-rendering="crispEdges" role="img" aria-label="Pixel Prajyotsna" style="display:block">
+<sc-for list="{{ px }}" as="p" hint-placeholder-count="200"><rect x="{{ p.x }}" y="{{ p.y }}" width="1.04" height="1.04" fill="{{ p.c }}"></rect></sc-for>
+<g class="eyes"><sc-for list="{{ eyes }}" as="p" hint-placeholder-count="4"><rect x="{{ p.x }}" y="{{ p.y }}" width="1.04" height="1.04" fill="{{ p.c }}"></rect></sc-for></g>
+<g class="{{ legA }}"><sc-for list="{{ legsA }}" as="p" hint-placeholder-count="20"><rect x="{{ p.x }}" y="{{ p.y }}" width="1.04" height="1.04" fill="{{ p.c }}"></rect></sc-for></g>
+<g class="{{ legB }}"><sc-for list="{{ legsB }}" as="p" hint-placeholder-count="20"><rect x="{{ p.x }}" y="{{ p.y }}" width="1.04" height="1.04" fill="{{ p.c }}"></rect></sc-for></g>
+</svg></div></div>
+</div>
+
+<sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}">
+<div style="position:absolute;left:50%;top:40px;transform:translateX(-50%);z-index:6;background:#fff6ee;color:#2a1e7a;border:3px solid #2a1e7a;box-shadow:6px 6px 0 #2a1e7a;padding:14px 20px;text-align:center">
+<p style="margin:0;font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:20px">Level up!</p>
+<p style="margin:6px 0 0;font-size:14px">Secret: I write and recite poetry.</p>
+</div>
+</sc-if>
+
+<div style="position:absolute;left:0;right:0;bottom:0;height:64px;background:#2a1e5c;border-top:6px solid #ffb3d9;box-shadow:inset 0 6px 0 #6a4fd6" aria-hidden="true"><span style="position:absolute;left:0;right:0;top:24px;height:6px;background:repeating-linear-gradient(90deg,#3b2a7a 0 18px,transparent 18px 36px)"></span></div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"sky":{"editor":"enum","options":["Auto (IST)","Late night","Pre-dawn","Dawn","Morning","Day","Sunset","Twilight","Night"],"default":"Auto (IST)","section":"Sky"},"navMode":{"editor":"enum","options":["Auto","Glass pill","Full bar"],"default":"Auto","section":"Navbar"},"$preview":{"width":1440,"height":940}}'>
+class Component extends DCLogic {
+  state = { cx: 9, dur: 0, face: 1, walking: false, jumping: false, got: [false, false, false, false, false], pop: -1, bubble: 'Hi! Click the ground and I will walk there.', xp: 0, toast: false };
+  componentDidMount() {
+    this.onScroll = () => {
+      const y = window.scrollY || document.documentElement.scrollTop || 0;
+      const pill = y > 40;
+      if (pill !== !!this.state.pill) this.setState({ pill });
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    this.onScroll();
+    this.tick = () => {
+      const d = new Date();
+      this.setState({ ist: (d.getUTCHours() * 60 + d.getUTCMinutes() + 330) % 1440 });
+    };
+    this.tick();
+    this.clockT = setInterval(this.tick, 30000);
+  }
+  componentWillUnmount() { window.removeEventListener('scroll', this.onScroll); clearInterval(this.clockT); clearTimeout(this.wt); clearTimeout(this.jt); clearTimeout(this.pt); clearTimeout(this.tt); }
+  walkTo(x) {
+    const s = this.state;
+    const nx = Math.max(8, Math.min(92, x));
+    const dur = Math.max(0.2, Math.abs(nx - s.cx) * 0.035);
+    clearTimeout(this.wt);
+    this.setState({ cx: nx, dur, face: nx < s.cx ? -1 : 1, walking: true });
+    this.wt = setTimeout(() => { this.setState({ walking: false }); this.arrive(nx); }, dur * 1000);
+  }
+  arrive(x) {
+    const i = this.coinX.findIndex((c, k) => !this.state.got[k] && Math.abs(c - x) < 4);
+    if (i >= 0) return this.collect(i);
+    const d = this.signX.findIndex((c) => Math.abs(c - x) < 5);
+    if (d >= 0) this.setState({ bubble: this.signName[d] + '? Press B or Enter.' });
+  }
+  collect(i) {
+    const got = this.state.got.slice();
+    got[i] = true;
+    const n = got.filter(Boolean).length;
+    this.setState({ got, pop: i, xp: Math.min(100, this.state.xp + 20), bubble: n === 5 ? 'All five! Secret unlocked.' : 'Nice, ' + n + ' of 5 coins.', toast: n === 5 });
+    clearTimeout(this.pt);
+    this.pt = setTimeout(() => this.setState({ pop: -1 }), 1000);
+    if (n === 5) { clearTimeout(this.tt); this.tt = setTimeout(() => this.setState({ toast: false }), 4000); }
+  }
+  jump() {
+    if (this.state.jumping) return;
+    this.setState({ jumping: true });
+    clearTimeout(this.jt);
+    this.jt = setTimeout(() => this.setState({ jumping: false }), 560);
+  }
+  enterNear() {
+    const d = this.signX.findIndex((c) => Math.abs(c - this.state.cx) < 7);
+    if (d >= 0 && this.signs && this.signs[d]) this.signs[d].click();
+    else this.setState({ bubble: 'Walk me to a sign first.' });
+  }
+  skyVals(s) {
+    const names = ['Late night', 'Pre-dawn', 'Dawn', 'Morning', 'Day', 'Sunset', 'Twilight', 'Night'];
+    const starts = [0, 210, 330, 420, 600, 960, 1110, 1200];
+    const m = typeof s.ist === 'number' ? s.ist : 0;
+    let auto = 0;
+    starts.forEach((b, i) => { if (m >= b) auto = i; });
+    const pick = names.indexOf(this.props.sky);
+    const idx = pick >= 0 ? pick : auto;
+    const night = [0, 1, 6, 7].includes(idx);
+    const pad = (n) => String(n).padStart(2, '0');
+    return {
+      skies: names.map((n, i) => ({ cls: 's' + i, op: i === idx ? '1' : '0' })),
+      themeCls: idx === 2 ? 'light' : '',
+      phase: names[idx],
+      clock: pad(Math.floor(m / 60)) + ':' + pad(m % 60),
+      isNight: night,
+      isDay: !night
+    };
+  }
+  renderVals() {
+    const s = this.state;
+    this.coinX = [10, 31, 52, 73, 93];
+    this.signX = [20, 41, 62, 83];
+    this.signName = ['About', 'Work', 'Experience', 'Contact'];
+    const coinY = [150, 190, 160, 200, 150];
+    const rows = ['....OOOOOOOO....', '...OHHHHHHHHO...', '..OHHHHHHHCCHO..', '..OHHHHHHHHHHO..', '.OHHHHSSSSHHHHO.', '.OHHSSSSSSSSHHO.', '.OHSSESSSSESSHO.', '.OHSSESSSSESSHO.', '.OHSBSSSSSSBSHO.', '.OHHSSSMMSSSHHO.', '.OHHHSSSSSSHHHO.', '.OHHOOSSSSOOHHO.', 'OHHOTTTTTTTTOHHO', 'OHHTTTTTTTTTTHHO', '.HOTTTTLLTTTTOH.', '.HOTTTLLLLTTTOH.', '..OSTTTTTTTTSO..', '..OSDDDDDDDDSO..', '...OPPPPPPPPO...', '...OPPPOOPPPO...', '...OPPPOOPPPO...'];
+    const map = { O: '#1b1452', H: '#2b1b2e', S: '#c98b63', B: '#f08aa8', M: '#8a3b4a', T: '#ff6fb5', D: '#c2408a', L: '#fff6ee', C: '#ffe48a', P: '#3b2a9a', K: '#fff6ee' };
+    const build = (list, oy) => { const out = []; list.forEach((r, y) => { for (let x = 0; x < 16; x++) { const k = r[x]; if (k !== 'E' && map[k]) out.push({ x, y: y + oy, c: map[k] }); } }); return out; };
+    const eyes = [];
+    rows.forEach((r, y) => { for (let x = 0; x < 16; x++) if (r[x] === 'E') eyes.push({ x, y, c: '#1b1452' }); });
+    const n = s.got.filter(Boolean).length;
+    const keep = (i) => (el) => { if (el) { this.signs = this.signs || []; this.signs[i] = el; } };
+    const near = (i) => () => this.setState({ bubble: this.signName[i] + ' this way!' });
+    return {
+      px: build(rows, 0), eyes,
+      legsA: build(['...OPPO..OPPO...', '...OKKO..OKKO...', '..OKKKO..OKKKO..'], 21),
+      legsB: build(['..OPPO....OPPO..', '..OKKO....OKKO..', '.OKKKO....OKKKO.'], 21),
+      legA: s.walking ? 'walkA' : '', legB: s.walking ? 'walkB' : 'hideB',
+      bobCls: s.walking ? '' : 'bob', jumpCls: s.jumping ? 'jump' : '',
+      ...this.skyVals(s),
+      navCls: (this.props.navMode === 'Glass pill' || ((this.props.navMode ?? 'Auto') === 'Auto' && s.pill)) ? 'nav pill' : 'nav',
+      cx: s.cx, dur: s.dur, face: s.face, bubble: s.bubble,
+      bubPos: s.cx > 70 ? 'right:0' : 'left:0',
+      got: n, lvl: '0' + (1 + Math.floor(s.xp / 40)), xpW: 'calc(' + s.xp + '% - 2px)',
+      screen: n === 5 ? 'SECRET FOUND' : n > 0 ? 'COINS ' + n + '/5' : 'PRESS START',
+      toast: s.toast,
+      coins: this.coinX.map((x, i) => ({ x, y: coinY[i], show: !s.got[i], pop: s.pop === i, grab: (e) => { if (e) e.stopPropagation(); this.walkTo(x); } })),
+      setS0: keep(0), setS1: keep(1), setS2: keep(2), setS3: keep(3),
+      near0: near(0), near1: near(1), near2: near(2), near3: near(3),
+      setWorld: (el) => { if (el) this.world = el; },
+      left: () => this.walkTo(this.state.cx - 8),
+      right: () => this.walkTo(this.state.cx + 8),
+      up: () => this.jump(),
+      down: () => this.enterNear(),
+      enter: () => this.enterNear(),
+      clickWorld: (e) => {
+        if (!this.world || (e.target.closest && e.target.closest('a,button'))) return;
+        const r = this.world.getBoundingClientRect();
+        this.walkTo(((e.clientX - r.left) / r.width) * 100);
+      },
+      key: (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); this.walkTo(this.state.cx + (e.key === 'ArrowRight' ? 7 : -7)); }
+        else if (e.key === ' ' || e.key === 'ArrowUp') { e.preventDefault(); this.jump(); }
+        else if (e.key === 'Enter') this.enterNear();
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

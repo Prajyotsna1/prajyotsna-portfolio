@@ -1,0 +1,86 @@
+/* Desktop: heading sits beside the claw machine; the prize card scrolls inside
+   the machine's height instead of making the section taller. */
+@media (min-width: 1101px) {
+  .root .wrap {
+    padding-top: 96px !important;
+    padding-bottom: 48px !important;
+    display: grid;
+    grid-template-columns: 396px minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: 72px;
+  }
+  .root .head {
+    grid-column: 2;
+    grid-row: 1;
+    max-width: none;
+  }
+  .root .h2 {
+    font-size: clamp(44px, 4.4vw, 64px);
+  }
+  .root .lede {
+    margin-top: 16px;
+  }
+  .root .gp {
+    display: contents;
+  }
+  .root .mwrap {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+  .root .side {
+    grid-column: 2;
+    grid-row: 2;
+    margin-top: 28px;
+    gap: 24px;
+    contain: size;
+    height: calc(100% - 28px);
+  }
+  .root .prize {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .root .pb {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+  }
+}
+
+/* Background grid: FitToScreen sets these variables so the squares are the same size
+   in every section and the lines carry on across section edges. */
+.root .ab.grid {
+  background-image: linear-gradient(rgba(106, 79, 214, 0.13) var(--grid-line, 4px), transparent var(--grid-line, 4px)),
+    linear-gradient(90deg, rgba(106, 79, 214, 0.13) var(--grid-line, 4px), transparent var(--grid-line, 4px)),
+    linear-gradient(#2a1e5c, #211763 38%, #1b1452);
+  background-size: var(--grid-size, 56px) var(--grid-size, 56px), var(--grid-size, 56px) var(--grid-size, 56px), 100% 100%;
+  background-position: 0 var(--grid-y, 0px), 0 var(--grid-y, 0px), 0 0;
+}
+
+/* "Visit site" link on the website projects. */
+.root .plink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 10px 16px;
+  background: #2a1e7a;
+  color: #fff6ee;
+  font: 700 15px 'Pixelify Sans', sans-serif;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 #ffb3d9;
+  transition: transform 0.12s steps(2), box-shadow 0.12s steps(2);
+}
+.root .plink:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 #ffb3d9;
+}
+.root .plink:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #ffb3d9;
+}
+.root .plink:focus-visible {
+  outline: 3px dashed #ffb3d9;
+  outline-offset: 4px;
+}

@@ -1,0 +1,50 @@
+/* Desktop: heading sits beside the computer instead of above it, so the section fits one screen. */
+@media (min-width: 1001px) {
+  .root .wrap {
+    padding-top: 96px !important;
+    padding-bottom: 48px !important;
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    grid-template-rows: auto 1fr;
+    column-gap: 56px;
+  }
+  .root .head {
+    grid-column: 2;
+    grid-row: 1;
+    max-width: none;
+  }
+  .root .h2 {
+    font-size: clamp(44px, 4.4vw, 64px);
+  }
+  .root .lede {
+    margin-top: 16px;
+  }
+  .root .g5 {
+    display: contents;
+  }
+  .root .pcc5 {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    align-self: center;
+    padding-top: 116px;
+  }
+  .root .side5 {
+    grid-column: 2;
+    grid-row: 2;
+    margin-top: 28px;
+  }
+  .root .shelf5 {
+    margin-top: 24px;
+    gap: 44px 24px;
+  }
+}
+
+/* Background grid: FitToScreen sets these variables so the squares are the same size
+   in every section and the lines carry on across section edges. */
+.root .ab.grid {
+  background-image: linear-gradient(rgba(106, 79, 214, 0.13) var(--grid-line, 4px), transparent var(--grid-line, 4px)),
+    linear-gradient(90deg, rgba(106, 79, 214, 0.13) var(--grid-line, 4px), transparent var(--grid-line, 4px)),
+    linear-gradient(#2a1e5c, #211763 38%, #1b1452);
+  background-size: var(--grid-size, 56px) var(--grid-size, 56px), var(--grid-size, 56px) var(--grid-size, 56px), 100% 100%;
+  background-position: 0 var(--grid-y, 0px), 0 var(--grid-y, 0px), 0 0;
+}

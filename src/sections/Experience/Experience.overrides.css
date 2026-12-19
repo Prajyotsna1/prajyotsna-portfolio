@@ -1,0 +1,107 @@
+/* The canvas fixes the deck at 485px, but its screen, door, progress bar and buttons
+   need more, so the buttons spilled onto the tape rack. Let the deck size to its contents. */
+@media (min-width: 701px) {
+  .root .deck3 {
+    height: auto !important;
+  }
+}
+
+/* Desktop: heading sits above the liner notes, beside the deck, so the section fits one screen. */
+@media (min-width: 1151px) {
+  .root .wrap {
+    /* extra room: the deck's carry handle sticks up toward the floating nav */
+    padding-top: 112px !important;
+    padding-bottom: 48px !important;
+    display: grid;
+    /* narrower than the canvas's 620px so the deck plus two rows of tapes fit one screen */
+    grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: 56px;
+  }
+  .root .head {
+    grid-column: 2;
+    grid-row: 1;
+    max-width: none;
+  }
+  .root .h2 {
+    font-size: clamp(44px, 4.4vw, 64px);
+  }
+  .root .lede {
+    margin-top: 16px;
+  }
+  .root .ge {
+    display: contents;
+  }
+  .root .left {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+  .root .notes {
+    grid-column: 2;
+    grid-row: 2;
+    margin-top: 28px;
+    contain: size;
+    height: calc(100% - 28px);
+    display: flex;
+    flex-direction: column;
+  }
+  .root .nb {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+  }
+  .root .deck3 {
+    width: 100% !important;
+  }
+  .root .shelf {
+    margin-top: 24px;
+  }
+  .root .rack {
+    row-gap: 14px;
+  }
+}
+
+/* Background grid: FitToScreen sets these variables so the squares are the same size
+   in every section and the lines carry on across section edges. */
+.root .ab.grid {
+  background-image: linear-gradient(rgba(106, 79, 214, 0.13) var(--grid-line, 4px), transparent var(--grid-line, 4px)),
+    linear-gradient(90deg, rgba(106, 79, 214, 0.13) var(--grid-line, 4px), transparent var(--grid-line, 4px)),
+    linear-gradient(#2a1e5c, #211763 38%, #1b1452);
+  background-size: var(--grid-size, 56px) var(--grid-size, 56px), var(--grid-size, 56px) var(--grid-size, 56px), 100% 100%;
+  background-position: 0 var(--grid-y, 0px), 0 var(--grid-y, 0px), 0 0;
+}
+
+/* Dates tag and the website links on the Lytus Digital liner notes. */
+.root .tg.dt {
+  background: #ffe48a;
+}
+.root .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 20px;
+}
+.root .plink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  background: #2a1e7a;
+  color: #fff6ee;
+  font: 700 14px 'Pixelify Sans', sans-serif;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 #ffb3d9;
+  transition: transform 0.12s steps(2), box-shadow 0.12s steps(2);
+}
+.root .plink:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 #ffb3d9;
+}
+.root .plink:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #ffb3d9;
+}
+.root .plink:focus-visible {
+  outline: 3px dashed #ffb3d9;
+  outline-offset: 4px;
+}

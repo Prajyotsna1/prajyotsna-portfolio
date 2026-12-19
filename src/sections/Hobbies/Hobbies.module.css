@@ -1,0 +1,423 @@
+.root{margin:0;background:#1b1452}
+.root a{color:#fff6ee}
+.root a:hover{color:#ffd1ea}
+.root .ab{position:relative;color:#fff6ee;font-family:'Inter Tight',sans-serif;background:linear-gradient(#2a1e5c,#211763 38%,#1b1452);overflow:clip}
+.root .ab.grid{background-image:linear-gradient(rgba(106,79,214,.13) 4px,transparent 4px),linear-gradient(90deg,rgba(106,79,214,.13) 4px,transparent 4px),linear-gradient(#2a1e5c,#211763 38%,#1b1452);background-size:56px 56px,56px 56px,100% 100%}
+.root .join{position:relative;height:64px;background:#2a1e5c;border-top:6px solid #ffb3d9;box-shadow:inset 0 6px 0 #6a4fd6}
+.root .join span{position:absolute;left:0;right:0;top:24px;height:6px;background:repeating-linear-gradient(90deg,#3b2a7a 0 18px,transparent 18px 36px)}
+.root .navwrap{position:sticky;top:0;z-index:50;height:0;padding:0 48px}
+.root .nav{max-width:860px;height:58px;margin:12px auto 0;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:0 10px 0 24px;border-radius:999px;background-color:rgba(42,30,122,.32);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 12px 32px rgba(20,12,60,.35)}
+.root .nav .lg{font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:22px;text-decoration:none;letter-spacing:.5px}
+.root .navl{display:flex;gap:30px;font-size:15px}
+.root .navl a{text-decoration:none;padding:4px 0}
+.root .navl a.on{box-shadow:0 2px 0 #ffb3d9}
+.root .hudp{display:flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:13px;background:rgba(255,255,255,.14);padding:8px 14px;border-radius:999px}
+.root .wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 48px}
+.root .label{margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#e7defe}
+.root .h2{margin:18px 0 0;font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:clamp(44px,5.4vw,80px);line-height:.95;letter-spacing:-0.01em;text-shadow:0 5px 0 #3b2a9a,0 10px 0 rgba(27,20,82,.5)}
+.root .lede{margin:24px 0 0;max-width:42ch;font-size:clamp(17px,1.4vw,20px);line-height:1.55;color:#fbf3ff}
+.root .mono{font-family:'IBM Plex Mono',monospace}
+.root .card{background:#fff6ee;color:#2a1e7a;border:3px solid #2a1e7a;box-shadow:6px 6px 0 #2a1e7a}
+.root .card>.bar{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;background:#2a1e7a;color:#fff6ee;font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.06em}
+.root .card>.bar i{width:9px;height:9px;background:#ffb3d9;display:block}
+.root .card>.bar i:nth-of-type(2){background:#ffe48a}
+.root .card>.bar i:nth-of-type(3){background:#9a8cf2}
+.root .card>.bar b{margin-left:8px;font-weight:500}
+.root .chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(27,20,82,.28);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.06em}
+.root .px{clip-path:polygon(0 6px,6px 6px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 6px) calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 6px),0 calc(100% - 6px))}
+.root .pxbtn{display:inline-flex;align-items:center;gap:14px;background:#fff6ee;color:#2a1e7a;text-decoration:none;font-weight:600;font-size:16px;padding:16px 26px;border:0;cursor:pointer;font-family:'Inter Tight',sans-serif}
+.root .pxbtn:hover{background:#ffe3f1;color:#2a1e7a}
+.root .pxbtn:focus-visible{outline:3px dashed #ffb3d9;outline-offset:4px}
+.root .bob{animation:bob_hob 1s steps(2) infinite}
+@keyframes bob_hob{50%{transform:translateY(-5px)}}
+.root .eyes{animation:eyes_hob 3.8s steps(1) infinite}
+@keyframes eyes_hob{96%{opacity:0}}
+.root .blink{animation:bl_hob 1.2s steps(1) infinite}
+@keyframes bl_hob{50%{opacity:0}}
+.root .jump{animation:jump_hob .55s cubic-bezier(.3,.7,.4,1)}
+@keyframes jump_hob{50%{transform:translateY(-54px)}}
+.root .toast{background:#fff6ee;color:#2a1e7a;border:3px solid #2a1e7a;box-shadow:6px 6px 0 #2a1e7a;padding:14px 20px;animation:tin_hob .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes tin_hob{from{transform:translateY(-16px);opacity:0}}
+.root .toast b{display:block;font:700 16px 'Pixelify Sans',sans-serif}
+.root .toast span{font-size:14px}
+.root .bgl{position:absolute;inset:0;background-position:center top;background-size:cover;background-repeat:no-repeat;image-rendering:pixelated}
+.root .s0{background-image:url(/sky/sky-latenight.webp)}
+.root .s1{background-image:url(/sky/sky-predawn.webp)}
+.root .s2{background-image:url(/sky/sky-dawn.webp)}
+.root .s3{background-image:url(/sky/sky-morning.webp)}
+.root .s4{background-image:url(/sky/sky-day.webp)}
+.root .s5{background-image:url(/sky/sky-sunset.webp)}
+.root .s6{background-image:url(/sky/sky-twilight.webp)}
+.root .s7{background-image:url(/sky/sky-night.webp)}
+.root button{font:inherit;color:inherit}
+@media (max-width:700px){.root .navwrap{padding:0 12px}
+.root .nav{padding:0 8px 0 18px}
+.root .navl{display:none!important}
+.root .wrap{padding:0 20px}
+.root .hudp{padding:7px 11px;font-size:12px}}
+@media (prefers-reduced-motion:reduce){.root *{animation:none!important;transition:none!important}}
+.root{-webkit-font-smoothing:antialiased;background:#1d1442}
+.root .roompage{font-family:'Inter Tight',system-ui,sans-serif;position:relative;height:100vh;min-height:640px;overflow:hidden;background:#1d1442}
+.root .scroller{position:absolute;inset:0;overflow:hidden;scrollbar-width:none}
+.root .scroller::-webkit-scrollbar{display:none}
+.root .stage{position:absolute;inset:0}
+.root .full{display:block;width:100%;height:100%}
+.root .roompage .navwrap{z-index:5}
+.root .hit{cursor:pointer;transition:filter .2s ease}
+.root .hit:hover{filter:brightness(1.08) drop-shadow(0 0 4px rgba(255,228,138,.95))}
+.root rect.hit:hover{filter:none;fill:rgba(255,228,138,.12)}
+.root .bk{transition:translate .35s cubic-bezier(.2,0,0,1),filter .2s ease}
+.root .bk.on{translate:0 -14px;filter:drop-shadow(0 0 7px rgba(255,228,138,1))}
+.root .pc{transition:translate .55s cubic-bezier(.3,0,.2,1),opacity .3s ease}
+.root .pc.mv{filter:drop-shadow(0 0 4px #ffe48a)}
+.root .pc.gone{opacity:0}
+.root .reel.spin{animation:spin_hob 1.2s linear infinite}
+@keyframes spin_hob{to{rotate:360deg}}
+.root .eq{transform-box:view-box;scale:1 .25}
+.root .eq.on{animation:eq_hob .45s ease-in-out infinite alternate}
+@keyframes eq_hob{to{scale:1 1}}
+.root .cone{transition:scale .1s}
+.root .blinds{transition:scale .6s cubic-bezier(.2,0,0,1)}
+.root .blinds.up{scale:1 .18}
+.root .lavag.off .lava{opacity:.35}
+.root .lavag.off .lava ellipse{animation-play-state:paused}
+.root .lava ellipse{animation:lv_hob 6s ease-in-out infinite alternate}
+.root .lava ellipse+ellipse{animation-duration:4.5s;animation-direction:alternate-reverse}
+@keyframes lv_hob{to{translate:0 -16px}}
+.root .night,.root .nsky{opacity:0;transition:opacity .9s ease}
+.root .night.on,.root .nsky.on{opacity:1}
+.root .twk{animation:bl_hob 2.4s steps(1) infinite}
+.root .fly{animation:fly_hob 6s ease-in-out infinite;filter:drop-shadow(0 0 3px #f4ffb0)}
+@keyframes fly_hob{0%,100%{translate:0 0;opacity:.2}30%{opacity:1}50%{translate:14px -18px}70%{opacity:.4}}
+.root .lglow.off{opacity:0}
+.root .bulb ellipse{opacity:.55;transition:opacity .6s}
+.root .lights-off .bulb ellipse{opacity:1;filter:drop-shadow(0 0 4px currentColor)}
+.root .lights-off .bulb.b0 ellipse{animation:bl_hob 1.4s steps(1) infinite}
+.root .lights-off .bulb.b1 ellipse{animation:bl_hob 1.4s steps(1) infinite;animation-delay:-.7s}
+.root .ch.off{display:none}
+.root .stat{opacity:0}
+.root .stat.on{opacity:1}
+.root .pop{opacity:0}
+.root .pop.p0{animation:popA_hob 1.1s ease-out}
+.root .pop.p1{animation:popB_hob 1.1s ease-out}
+@keyframes popA_hob{0%{opacity:0;translate:0 10px}20%{opacity:1}80%{opacity:1}100%{opacity:0;translate:0 -22px}}
+@keyframes popB_hob{0%{opacity:0;translate:0 10px}20%{opacity:1}80%{opacity:1}100%{opacity:0;translate:0 -22px}}
+.root .real .mote{animation:mote_hob 9s ease-in-out infinite}
+@keyframes mote_hob{0%{translate:0 0;opacity:0}20%{opacity:.8}50%{translate:14px -18px}80%{opacity:.6}100%{translate:26px 6px;opacity:0}}
+.root .real .vcr{animation:bl_hob 1s steps(1) infinite}
+.root .real .roll{animation:roll_hob 3.4s linear infinite}
+@keyframes roll_hob{to{translate:0 90px}}
+.root .real .led{filter:drop-shadow(0 0 3px #ff3b3b)}
+.root .quill{transform-box:view-box}
+.root .sel-poem .quill{animation:qw_hob .9s ease-in-out infinite}
+@keyframes qw_hob{50%{rotate:-4deg;translate:-3px 2px}}
+.root .scrib{stroke-dasharray:300}
+.root .sel-poem .scrib{animation:scr_hob 2.4s linear infinite}
+@keyframes scr_hob{from{stroke-dashoffset:300}}
+.root .title3{position:absolute;left:28px;bottom:26px;z-index:4;padding:14px 18px 14px;border-radius:16px;background:rgba(27,20,82,.62);border:1px solid rgba(255,255,255,.22);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff6ee;max-width:330px}
+.root .title3 .label{margin:0}
+.root .title3 h2{margin:4px 0 2px;font:700 34px/1 'Pixelify Sans',sans-serif}
+.root .title3 p{margin:0;font-size:15px;color:#e7defe}
+.root .chips3{position:absolute;left:50%;bottom:26px;translate:-50% 0;z-index:4;display:flex;gap:8px;padding:6px;border-radius:999px;background:rgba(27,20,82,.62);border:1px solid rgba(255,255,255,.22);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.root .chips3 button{height:40px;padding:0 15px;border:0;border-radius:999px;background:transparent;color:#fff6ee;font:600 14px 'Inter Tight',sans-serif;cursor:pointer;transition:background-color .15s ease,transform .08s ease}
+.root .chips3 button:hover{background:rgba(255,255,255,.14)}
+.root .chips3 button:active{transform:scale(.96)}
+.root .chips3 button.on{background:#ffe48a;color:#2a1e7a}
+.root .chips3 .lt{background:#fff6ee;color:#2a1e7a}
+.root .chips3 button:focus-visible,.root .pnl button:focus-visible{outline:3px dashed #ffb3d9;outline-offset:3px}
+.root .pnl{position:absolute;z-index:6;top:104px;left:24px;width:360px;max-height:calc(100% - 200px);overflow:auto;padding:22px 24px 24px;background:#fff6ee;color:#2a1e7a;border-radius:6px;box-shadow:0 0 0 3px #2a1e7a,8px 10px 0 3px rgba(10,6,40,.5);animation:pin_hob .35s cubic-bezier(.2,0,0,1)}
+@keyframes pin_hob{from{opacity:0;translate:-16px 0}}
+.root .pnl h3{margin:2px 0 10px;font:700 30px/1.05 'Pixelify Sans',sans-serif}
+.root .pnl p{margin:0 0 12px;font-size:16px;line-height:1.55}
+.root .rk{font:500 12.5px 'IBM Plex Mono',monospace!important;letter-spacing:.08em;text-transform:uppercase;color:#6a5c9a;margin:0 0 4px!important}
+.root .x{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;border-radius:50%;background:transparent;font-size:24px;color:#2a1e7a;cursor:pointer}
+.root .x:hover{background:#efe9ff}
+.root .row{display:flex;gap:10px;margin:6px 0 14px}
+.root .btn{height:44px;padding:0 16px;border:0;border-radius:10px;background:#efe9ff;color:#2a1e7a;font:600 15px 'Inter Tight',sans-serif;cursor:pointer;box-shadow:0 0 0 2px #2a1e7a,0 4px 0 2px #2a1e7a;transition:transform .08s ease,box-shadow .08s ease}
+.root .btn:active{transform:translateY(3px) scale(.96);box-shadow:0 0 0 2px #2a1e7a,0 1px 0 2px #2a1e7a}
+.root .btn.pri{background:#ffe48a}
+.root .todo{color:#8a80b8;font-style:italic;border:2px dashed #c9c2e6;padding:12px 14px;font-size:15px!important}
+.root .note{font-size:13px!important;color:#8a80b8}
+.root .move{font:600 18px 'IBM Plex Mono',monospace!important;font-variant-numeric:tabular-nums}
+.root .jcard{background:linear-gradient(#fff6ee 0 64px,#fff6ee 64px);border-top:10px solid #ff4fa3}
+.root .np{display:flex;align-items:center;gap:12px;padding:10px 12px;margin:0 0 12px;background:#1d1a26;color:#7cf0b0;border-radius:8px}
+.root .np b{display:block;font:600 14px 'IBM Plex Mono',monospace}
+.root .np i{display:block;font-style:normal;font-size:12px;color:#4fbf86}
+.root .tape{display:flex;gap:8px;padding:6px 10px;background:#3a3248;border-radius:6px}
+.root .tape .r{width:16px;height:16px;border-radius:50%;background:radial-gradient(#2a2433 30%,#fff6ee 32% 60%,#2a2433 62%);display:block}
+.root .tape .r.spin{animation:spin_hob 1.2s linear infinite}
+.root .songs{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:4px}
+.root .song{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:6px 10px;border:0;border-radius:8px;background:transparent;text-align:left;cursor:pointer;color:#2a1e7a;transition:background-color .15s ease}
+.root .song:hover{background:#efe9ff}
+.root .song.on{background:#ffe48a}
+.root .song .no{font:500 12px 'IBM Plex Mono',monospace;color:#6a5c9a;font-variant-numeric:tabular-nums}
+.root .song .st{flex:1;min-width:0}
+.root .song b{display:block;font:600 15px 'Inter Tight',sans-serif}
+.root .song i{display:block;font-size:13px;color:#8a80b8}
+.root .song .pl{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#2a1e7a;color:#fff6ee;font-size:12px}
+.root .paper{padding:16px 18px 20px;background:repeating-linear-gradient(#fffdf6 0 31px,#c9d8f0 31px 32px);border:1px solid #e3d8c0;rotate:-1deg}
+.root .paper .type{font:500 24px/32px 'Caveat',cursive;color:#2a3a7a;margin:0;overflow:hidden;white-space:nowrap;width:0;animation:typ_hob 2.2s steps(34) .3s forwards}
+@keyframes typ_hob{to{width:100%}}
+.root .magwrap{position:absolute;inset:0;z-index:7;display:flex;align-items:center;justify-content:center;gap:40px}
+.root .scrim{position:absolute;inset:0;border:0;background:rgba(10,6,32,.55);cursor:pointer;animation:fade_hob .3s}
+@keyframes fade_hob{from{opacity:0}}
+.root .mag{position:relative;width:min(46vh,380px);aspect-ratio:1;animation:magin_hob .55s cubic-bezier(.2,0,0,1)}
+@keyframes magin_hob{from{scale:.25;rotate:-25deg;opacity:0}}
+.root .lens{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:#fff6ee;box-shadow:0 0 0 14px #2a2433,0 0 0 18px #9aa0b8,0 0 0 21px #2a2433,14px 18px 0 18px rgba(10,6,40,.45)}
+.root .lens-in{position:absolute;inset:-6%;display:flex;align-items:center;justify-content:center;background:radial-gradient(#5e3b27,#3a2418)}
+.root .mcov{height:74%;width:auto;filter:drop-shadow(6px 8px 10px rgba(0,0,0,.5));animation:zoomc_hob .6s .1s cubic-bezier(.2,0,0,1) both}
+@keyframes zoomc_hob{from{scale:.6}}
+.root .glint{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.45),transparent 30%),radial-gradient(circle at 70% 80%,rgba(255,255,255,.1),transparent 40%);pointer-events:none}
+.root .handle{position:absolute;width:30px;height:150px;right:-6%;bottom:-34%;rotate:-42deg;border-radius:12px;background:linear-gradient(90deg,#5a3624,#b98058 40%,#4a2c1d);box-shadow:0 0 0 3px #2a2433}
+.root .minfo{position:relative;top:auto;left:auto;right:auto;z-index:1;animation:pin_hob .45s .1s cubic-bezier(.2,0,0,1) both}
+.root .minfo h3{font-size:32px}
+.root .au{font-size:17px!important;color:#6a5c9a}
+@media (max-width:700px){.root .scroller{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity}
+.root .stage{position:relative;inset:auto;height:100%;aspect-ratio:1200/720}
+.root .title3{left:12px;right:12px;top:84px;bottom:auto;max-width:none;padding:10px 14px}
+.root .title3 h2{font-size:24px}
+.root .title3 p{font-size:13px}
+.root .chips3{left:8px;right:8px;translate:none;bottom:12px;overflow-x:auto;justify-content:flex-start;border-radius:16px}
+.root .chips3 button{flex:none;height:40px;padding:0 13px}
+.root .pnl{left:8px;right:8px;width:auto;top:auto;bottom:70px;max-height:62%;animation-name:pup_hob}
+@keyframes pup_hob{from{opacity:0;translate:0 20px}}
+.root .magwrap{flex-direction:column;justify-content:flex-start;padding-top:96px;gap:18px}
+.root .mag{width:min(62vw,240px)}
+.root .minfo{left:auto;right:auto;bottom:auto;width:calc(100% - 16px);max-height:none}
+.root .cam{display:none}}
+@media (prefers-reduced-motion:reduce){.root .reel,.root .eq,.root .lava ellipse,.root .mote,.root .pop,.root .mag,.root .mcov,.root .paper .type{animation:none!important}
+.root .paper .type{width:auto}}
+.root .arc .twk{animation:bl_hob 2.4s steps(1) infinite}
+.root .arc .hit:hover{filter:drop-shadow(0 0 6px rgba(255,228,138,.9))}
+.root .say{opacity:0;translate:0 6px;transition:opacity .25s ease,translate .25s ease}
+.root .say.on{opacity:1;translate:0 0}
+.root .spr{transition:translate .2s}
+.root .spr:active{translate:0 -8px}
+.root .hdr{position:absolute;z-index:4;left:max(4vw,32px);top:100px;color:#fff6ee;pointer-events:none;max-width:560px}
+.root .hdr .h2{margin-top:10px}
+.root .hdr .lede{margin-top:10px;max-width:34ch}
+.root .coil.spin{animation:coil_hob .7s linear}
+@keyframes coil_hob{to{rotate:360deg}}
+.root .key:active{translate:0 3px}
+.root .slot{animation:bl_hob 1.4s steps(1) infinite}
+@keyframes tube_hob{to{opacity:.55}}
+.root .roompage{background:#0a0626}
+@media (max-width:1100px){.root .hdr .h2{font-size:48px}
+.root .hdr .lede{font-size:16px;max-width:34ch}}
+@media (max-width:700px){.root .hdr{top:84px;left:16px;right:16px}
+.root .hdr .h2{font-size:34px;margin-top:8px}
+.root .hdr .lede{display:none}}
+.root .vend{transform-box:fill-box;transform-origin:50% 50%;transition:translate .95s cubic-bezier(.55,0,.75,.45),rotate .95s}
+.root .vend.on{translate:0 var(--dy);rotate:-7deg;filter:none}
+.root .lift{transform-box:fill-box;transform-origin:50% 50%;transition:translate .8s cubic-bezier(.4,0,.2,1),scale .8s}
+.root .lift.up{translate:0 -10px;filter:drop-shadow(0 0 8px #ffe48a)}
+.root .lift.carry{translate:var(--lx) var(--ly);scale:.82}
+.root .plat{transition:translate .6s cubic-bezier(.4,0,.2,1)}
+.root .beacon.on{animation:bl_hob .4s steps(1) infinite}
+.root .flap{transition:scale .35s cubic-bezier(.2,0,0,1)}
+.root .flap.open{scale:1 .2}
+.root .coinfly{opacity:0}
+.root .coinfly.c0{animation:cfA_hob .6s ease-in}
+.root .coinfly.c1{animation:cfB_hob .6s ease-in}
+@keyframes cfA_hob{0%{opacity:1;translate:0 -30px}80%{opacity:1}100%{opacity:0;translate:0 26px}}
+@keyframes cfB_hob{0%{opacity:1;translate:0 -30px}80%{opacity:1}100%{opacity:0;translate:0 26px}}
+.root .lcdt.s0{animation:shA_hob .4s}
+.root .lcdt.s1{animation:shB_hob .4s}
+@keyframes shA_hob{25%{translate:-4px 0}75%{translate:4px 0}}
+@keyframes shB_hob{25%{translate:-4px 0}75%{translate:4px 0}}
+.root .neonT{filter:drop-shadow(0 0 6px currentColor)}
+.root .neonT.n1{color:#ff6fb5;animation:tube_hob 2.2s ease-in-out infinite alternate}
+.root .neonT.n2{color:#7fc8c0;animation:tube_hob 2.8s ease-in-out infinite alternate;animation-delay:-1s}
+.root .scroll{animation:mq_hob 12s linear infinite}
+@keyframes mq_hob{to{translate:-560px 0}}
+.root .lightbar{animation:tube_hob 2s ease-in-out infinite alternate}
+.root .selbox{transition:translate .2s cubic-bezier(.2,0,0,1)}
+.root .tile.on rect{fill:#ffe48a}
+.root .deliv{animation:bl_hob .8s steps(1) infinite}
+@media (prefers-reduced-motion:reduce){.root .scroll,.root .neonT,.root .lightbar,.root .beacon,.root .deliv{animation:none!important}}
+.root .spin.on{animation:spin_hob 1.4s linear infinite}
+.root .vinyl.on{animation-duration:1.8s}
+@keyframes spin_hob{to{rotate:360deg}}
+.root .eq{transform-box:view-box;scale:1 .2;transition:scale .3s}
+.root .eq.on{animation:eqb_hob .42s ease-in-out infinite alternate}
+@keyframes eqb_hob{to{scale:1 1}}
+.root .cone.on{animation:thump_hob .45s ease-in-out infinite}
+@keyframes thump_hob{50%{scale:1.1}}
+.root .phones.on{animation:bop_hob .5s ease-in-out infinite}
+@keyframes bop_hob{50%{translate:0 -8px;rotate:-3deg}}
+.root .mnote{opacity:0}
+.root .mnote.on{animation:flt_hob 3.2s ease-in-out infinite}
+@keyframes flt_hob{0%{opacity:0;translate:0 20px}30%{opacity:1}100%{opacity:0;translate:14px -60px}}
+.root .tape.on,.root .sleeve.on{translate:0 -16px;filter:drop-shadow(0 0 8px rgba(255,228,138,1))}
+.root .trk.on .trkbg,.root .mi.on .mibg{fill:#ffe48a}
+.root .mi.on .mibg{fill:#2a2477}
+.root .trk:hover .trkbg{fill:#efe9ff}
+.root .mi:hover .mibg{fill:#1e1a5e}
+.root .arm{transition:rotate .7s cubic-bezier(.3,0,.2,1)}
+.root .arm.on{rotate:22deg}
+.root .pitch{transition:y .3s}
+.root .press:active{translate:0 3px}
+.root .neonT{filter:drop-shadow(0 0 6px currentColor)}
+.root .neonT.n1{color:#ff6fb5;animation:tube_hob 2.2s ease-in-out infinite alternate}
+.root .neonT.n2{color:#7fc8c0;animation:tube_hob 2.8s ease-in-out infinite alternate;animation-delay:-1s}
+.root .neonText{filter:drop-shadow(0 0 8px #ff6fb5)}
+.root .fall{animation:fall_hob 1.8s linear infinite;animation-play-state:paused}
+.root .playing .fall{animation-play-state:running}
+@keyframes fall_hob{to{translate:0 300px}}
+.root .stick{transition:translate .15s}
+.root .stick.u{translate:0 -6px}
+.root .stick.d{translate:0 6px}
+@media (prefers-reduced-motion:reduce){.root .spin,.root .eq,.root .cone,.root .phones,.root .mnote,.root .fall,.root .neonT{animation:none!important}}
+.root .wpaper{scale:1 .07;transition:scale .6s cubic-bezier(.3,0,.2,1)}
+.root .wpaper.open{scale:1 1}
+.root .roll2{translate:0 calc(var(--h) * -1);transition:translate .6s cubic-bezier(.3,0,.2,1)}
+.root .roll2.open{translate:0 0}
+.root .roll2u{translate:0 var(--h);transition:translate .6s cubic-bezier(.3,0,.2,1)}
+.root .roll2u.open{translate:0 0}
+.root .wpaperh{scale:.06 1;transition:scale .6s cubic-bezier(.3,0,.2,1)}
+.root .wpaperh.open{scale:1 1}
+.root .roll2h{translate:calc(var(--w) * -1) 0;transition:translate .6s cubic-bezier(.3,0,.2,1)}
+.root .roll2h.open{translate:0 0}
+.root .wln{clip-path:inset(0 100% 0 0)}
+.root .wln.done{clip-path:inset(0 0 0 0)}
+.root .wln.w0{animation-name:rvA_hob;animation-timing-function:linear;animation-fill-mode:both}
+.root .wln.w1{animation-name:rvB_hob;animation-timing-function:linear;animation-fill-mode:both}
+@keyframes rvA_hob{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes rvB_hob{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.root .wq.q0{animation:qwA_hob 3.6s ease-in-out}
+.root .wq.q1{animation:qwB_hob 3.6s ease-in-out}
+.root .ripple{opacity:0;transform-box:fill-box;transform-origin:center}
+.root .ripple.d0{animation:rpA_hob .7s ease-out}
+.root .ripple.d1{animation:rpB_hob .7s ease-out}
+@keyframes rpA_hob{0%{opacity:1;scale:.3}100%{opacity:0;scale:2.4}}
+@keyframes rpB_hob{0%{opacity:1;scale:.3}100%{opacity:0;scale:2.4}}
+.root .drop{opacity:0}
+.root .drop.d0{animation:dpA_hob .5s ease-in}
+.root .drop.d1{animation:dpB_hob .5s ease-in}
+@keyframes dpA_hob{0%{opacity:1;translate:0 -10px}100%{opacity:0;translate:0 26px}}
+@keyframes dpB_hob{0%{opacity:1;translate:0 -10px}100%{opacity:0;translate:0 26px}}
+.root .wspark{animation:bl_hob 1.8s steps(1) infinite}
+.root .door{transition:scale .6s cubic-bezier(.3,0,.2,1),opacity .6s}
+.root .door.open{scale:.08 1;opacity:.6}
+.root .inkbar{transition:width .5s ease}
+.root .neonT{filter:drop-shadow(0 0 6px currentColor)}
+.root .neonT.n1{color:#ff6fb5;animation:tube_hob 2.2s ease-in-out infinite alternate}
+.root .neonT.n2{color:#7fc8c0;animation:tube_hob 2.8s ease-in-out infinite alternate;animation-delay:-1s}
+.root .blinkw{animation:bl_hob .8s steps(1) infinite}
+@media (prefers-reduced-motion:reduce){.root .wq,.root .float,.root .wspark,.root .neonT{animation:none!important}
+.root .wln{clip-path:none!important}}
+@keyframes qwA_hob{0%{translate:0px 0px}6%{translate:0px -50px}10%{translate:90px -168px}30%{translate:256px -168px}32%{translate:256px -198px}35%{translate:90px -122px}55%{translate:250px -122px}57%{translate:250px -152px}60%{translate:114px -76px}75%{translate:224px -76px}85%{translate:224px -106px}100%{translate:0px 0px}}
+@keyframes qwB_hob{0%{translate:0px 0px}6%{translate:0px -50px}10%{translate:90px -168px}30%{translate:256px -168px}32%{translate:256px -198px}35%{translate:90px -122px}55%{translate:250px -122px}57%{translate:250px -152px}60%{translate:114px -76px}75%{translate:224px -76px}85%{translate:224px -106px}100%{translate:0px 0px}}
+
+
+/* ---- Hobbies.overrides.css ---- */
+/* Boombox screen: a title too long for the screen scrolls like an LCD marquee.
+   The text holds the title twice, so moving it by half its width loops seamlessly. */
+.root .lcdmarq.run {
+  transform-box: fill-box;
+  animation-name: lcdmarq_hob;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes lcdmarq_hob {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* The night scene is drawn for a 5:3 screen and anchored to the bottom. On wider,
+   shorter screens its top is cropped and the vending machine rises under the title,
+   so the title moves into the open sky between the machine and the hoop. */
+@media (min-width: 701px) and (min-aspect-ratio: 5/3) {
+  .root .hdr {
+    left: 29%;
+    top: 92px;
+    max-width: min(520px, 40%);
+  }
+  .root .hdr .h2 {
+    font-size: clamp(40px, 4.2vw, 64px);
+  }
+}
+
+/* Short screens: shrink the title so it clears the scene's props. */
+@media (min-width: 701px) and (max-height: 820px) {
+  .root .hdr {
+    top: 84px;
+  }
+  .root .hdr .lede {
+    font-size: 16px;
+  }
+}
+
+/* Phones only: the scene is wider than the screen, so say so. Fades out after the first swipe. */
+.root .swipe {
+  display: none;
+}
+@media (max-width: 700px) {
+  /* Sits in the title block, directly under "My hobbies", clear of the scene's objects. */
+  .root .swipe {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 14px 0 0;
+    padding: 7px 14px;
+    white-space: nowrap;
+    pointer-events: none;
+    font: 700 14px 'Pixelify Sans', sans-serif;
+    letter-spacing: 0.02em;
+    color: #2a1e7a;
+    background: #ffe48a;
+    border: 3px solid #2a1e7a;
+    box-shadow: 4px 4px 0 #2a1e7a;
+    transition: opacity 0.4s, translate 0.4s;
+    animation: swipein_hob 0.5s 0.6s both cubic-bezier(0.2, 1.4, 0.4, 1);
+  }
+  .root .swipe.gone {
+    opacity: 0;
+    translate: 0 -6px;
+  }
+  .root .swipe .sa {
+    font-size: 12px;
+    animation: nudge_hob 1.1s steps(2) infinite;
+  }
+  .root .swipe .sa.l {
+    animation-direction: reverse;
+  }
+}
+@keyframes swipein_hob {
+  from {
+    opacity: 0;
+    translate: 0 -8px;
+  }
+}
+@keyframes nudge_hob {
+  50% {
+    transform: translateX(3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .root .swipe,
+  .root .swipe .sa {
+    animation: none;
+  }
+}
+
+/* Phones: 100vh includes the space behind the browser's address bar, which hid the chips row.
+   svh is the height actually visible. */
+.root .roompage {
+  height: 100vh;
+  height: 100svh;
+}
+
+/* Poems panel: the poem in handwriting. */
+.root .pnl .poem {
+  margin: 4px 0 10px;
+  font: 600 20px/1.45 Caveat, cursive;
+  color: #2a3a7a;
+}
+.root .pnl .sign {
+  margin: 0;
+  font: 600 20px/1.2 Caveat, cursive;
+  color: #2a3a7a;
+  text-align: right;
+}

@@ -1,0 +1,190 @@
+.root{margin:0;background:#1b1452}
+.root a{color:#fff6ee}
+.root a:hover{color:#ffd1ea}
+.root .ab{position:relative;color:#fff6ee;font-family:'Inter Tight',sans-serif;background:linear-gradient(#2a1e5c,#211763 38%,#1b1452);overflow:clip}
+.root .ab.grid{background-image:linear-gradient(rgba(106,79,214,.13) 4px,transparent 4px),linear-gradient(90deg,rgba(106,79,214,.13) 4px,transparent 4px),linear-gradient(#2a1e5c,#211763 38%,#1b1452);background-size:56px 56px,56px 56px,100% 100%}
+.root .join{position:relative;height:64px;background:#2a1e5c;border-top:6px solid #ffb3d9;box-shadow:inset 0 6px 0 #6a4fd6}
+.root .join span{position:absolute;left:0;right:0;top:24px;height:6px;background:repeating-linear-gradient(90deg,#3b2a7a 0 18px,transparent 18px 36px)}
+.root .navwrap{position:sticky;top:0;z-index:50;height:0;padding:0 48px}
+.root .nav{max-width:860px;height:58px;margin:12px auto 0;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:0 10px 0 24px;border-radius:999px;background-color:rgba(42,30,122,.32);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 12px 32px rgba(20,12,60,.35)}
+.root .nav .lg{font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:22px;text-decoration:none;letter-spacing:.5px}
+.root .navl{display:flex;gap:30px;font-size:15px}
+.root .navl a{text-decoration:none;padding:4px 0}
+.root .navl a.on{box-shadow:0 2px 0 #ffb3d9}
+.root .hudp{display:flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:13px;background:rgba(255,255,255,.14);padding:8px 14px;border-radius:999px}
+.root .wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 48px}
+.root .label{margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#e7defe}
+.root .h2{margin:18px 0 0;font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:clamp(44px,5.4vw,80px);line-height:.95;letter-spacing:-0.01em;text-shadow:0 5px 0 #3b2a9a,0 10px 0 rgba(27,20,82,.5)}
+.root .lede{margin:24px 0 0;max-width:42ch;font-size:clamp(17px,1.4vw,20px);line-height:1.55;color:#fbf3ff}
+.root .mono{font-family:'IBM Plex Mono',monospace}
+.root .card{background:#fff6ee;color:#2a1e7a;border:3px solid #2a1e7a;box-shadow:6px 6px 0 #2a1e7a}
+.root .card>.bar{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;background:#2a1e7a;color:#fff6ee;font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.06em}
+.root .card>.bar i{width:9px;height:9px;background:#ffb3d9;display:block}
+.root .card>.bar i:nth-of-type(2){background:#ffe48a}
+.root .card>.bar i:nth-of-type(3){background:#9a8cf2}
+.root .card>.bar b{margin-left:8px;font-weight:500}
+.root .chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(27,20,82,.28);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.06em}
+.root .px{clip-path:polygon(0 6px,6px 6px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 6px) calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 6px),0 calc(100% - 6px))}
+.root .pxbtn{display:inline-flex;align-items:center;gap:14px;background:#fff6ee;color:#2a1e7a;text-decoration:none;font-weight:600;font-size:16px;padding:16px 26px;border:0;cursor:pointer;font-family:'Inter Tight',sans-serif}
+.root .pxbtn:hover{background:#ffe3f1;color:#2a1e7a}
+.root .pxbtn:focus-visible{outline:3px dashed #ffb3d9;outline-offset:4px}
+.root .bob{animation:bob_foot 1s steps(2) infinite}
+@keyframes bob_foot{50%{transform:translateY(-5px)}}
+.root .eyes{animation:eyes_foot 3.8s steps(1) infinite}
+@keyframes eyes_foot{96%{opacity:0}}
+.root .blink{animation:bl_foot 1.2s steps(1) infinite}
+@keyframes bl_foot{50%{opacity:0}}
+.root .jump{animation:jump_foot .55s cubic-bezier(.3,.7,.4,1)}
+@keyframes jump_foot{50%{transform:translateY(-54px)}}
+.root .toast{background:#fff6ee;color:#2a1e7a;border:3px solid #2a1e7a;box-shadow:6px 6px 0 #2a1e7a;padding:14px 20px;animation:tin_foot .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes tin_foot{from{transform:translateY(-16px);opacity:0}}
+.root .toast b{display:block;font:700 16px 'Pixelify Sans',sans-serif}
+.root .toast span{font-size:14px}
+.root .bgl{position:absolute;inset:0;background-position:center top;background-size:cover;background-repeat:no-repeat;image-rendering:pixelated}
+.root button{font:inherit;color:inherit}
+@media (max-width:700px){.root .navwrap{padding:0 12px}
+.root .nav{padding:0 8px 0 18px}
+.root .navl{display:none!important}
+.root .wrap{padding:0 20px}
+.root .hudp{padding:7px 11px;font-size:12px}}
+@media (prefers-reduced-motion:reduce){.root *{animation:none!important;transition:none!important}}
+.root .join{position:relative;height:64px;background:#2a1e5c;border-top:6px solid #ffb3d9;box-shadow:inset 0 6px 0 #6a4fd6}
+.root .join span{position:absolute;left:0;right:0;top:24px;height:6px;background:repeating-linear-gradient(90deg,#3b2a7a 0 18px,transparent 18px 36px)}
+.root .ft{position:relative;overflow:clip;font-family:'Inter Tight',sans-serif}
+.root .ab.fa{height:960px;color:#1b1452;background:#f4efe9;background-image:radial-gradient(rgba(27,20,82,.07) 1px,transparent 1.2px);background-size:6px 6px}
+.root .fa .nav{color:#1b1452;background-color:rgba(255,255,255,.6);border:1px solid rgba(27,20,82,.16);box-shadow:0 10px 28px rgba(27,20,82,.12)}
+.root .fa .nav a{color:#1b1452}
+.root .fa .lg span{color:#ff6fb5!important}
+.root .fa .hudp{background:rgba(27,20,82,.08)}
+.root .fa .hudp span:last-child{color:#c2408a!important}
+.root .fa .hd2{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;padding-top:132px}
+.root .fa .label{color:#3b2a7a}
+.root .fa .huge{margin:18px 0 0;font-family:'Pixelify Sans',sans-serif;font-weight:700;font-size:clamp(72px,10.4vw,156px);line-height:.9;letter-spacing:-.01em;color:#1b1452;text-shadow:6px 6px 0 #ffb3d9}
+.root .fa .lede{margin-top:22px;color:#3b2a7a}
+.root .fa .acts{display:flex;align-items:center;gap:28px;margin-top:30px;flex-wrap:wrap}
+.root .fa .cta{background:#1b1452;color:#fff6ee}
+.root .fa .cta:hover{background:#2a1e7a;color:#fff6ee}
+.root .fa .cta:active{scale:.96}
+.root .fa .cta span{font-family:'Pixelify Sans',sans-serif}
+.root .fa .link{color:#1b1452;font-size:16px;text-underline-offset:5px}
+.root .fa .link:hover{color:#c2408a}
+.root .fa .side{display:flex;flex-direction:column;align-items:flex-end;gap:16px;padding-bottom:10px}
+.root .fa .icons{display:flex;gap:14px}
+.root .fa .ic{display:grid;place-items:center;width:48px;height:48px;color:#1b1452;border:2px solid rgba(27,20,82,.25);transition:translate .12s,background-color .15s}
+.root .fa .ic:hover{translate:0 -3px;background:rgba(255,111,181,.14);color:#c2408a}
+.root .fa .meta{margin:0;text-align:right;font:500 13px/1.7 'IBM Plex Mono',monospace;letter-spacing:.04em;color:#4b4a6a}
+.root .fa .meta a{color:#1b1452}
+.root .fa .crowd{height:440px}
+.root .fa .ch.back{filter:saturate(.75) brightness(.9)}
+.root .fa .tableedge{position:absolute;left:0;right:0;bottom:0;height:22px;background:#1b1452;background-image:repeating-linear-gradient(90deg,#2a1e7a 0 8px,transparent 8px 16px);border-top:4px solid #ffb3d9}
+@media (max-width:900px){.root .fa{height:auto;min-height:1040px;padding-bottom:440px}
+.root .fa .hd2{flex-direction:column;align-items:flex-start;padding-top:112px}
+.root .fa .side{align-items:flex-start}
+.root .fa .meta{text-align:left}}
+.root .crowd{position:absolute;left:0;right:0;bottom:0;width:100%;overflow:visible}
+.root .ch{cursor:pointer}
+.root .ch .bd{animation:cbob_foot var(--b) steps(2) infinite;animation-delay:calc(var(--d) * -1)}
+@keyframes cbob_foot{50%{transform:translateY(-1px)}}
+.root .ch .hd{animation:nod_foot 5.2s steps(1) infinite;animation-delay:calc(var(--d) * -3)}
+@keyframes nod_foot{0%,38%,100%{transform:translate(0,0)}40%,58%{transform:translate(0,1px)}70%,82%{transform:translate(1px,0)}}
+.root .ch .ey{animation:blink_foot 4.2s steps(1) infinite;animation-delay:calc(var(--d) * -2)}
+@keyframes blink_foot{95%{opacity:0}}
+.root .ch .sc{animation:glow_foot .9s steps(2) infinite;animation-delay:calc(var(--d) * -1)}
+@keyframes glow_foot{50%{opacity:.55}}
+.root .ch .dot{animation:run_foot 1.6s steps(4) infinite;animation-delay:calc(var(--d) * -1)}
+@keyframes run_foot{to{transform:translateX(3px)}}
+.root .ch .bub{opacity:0;transform:translateY(2px);transition:opacity .2s,transform .2s}
+.root .ch:hover .bub,.root .ch:focus .bub,.root .ch.say .bub{opacity:1;transform:none}
+.root .ch:hover .bd{animation:hop_foot .5s steps(3) infinite}
+@keyframes hop_foot{50%{transform:translateY(-3px)}}
+.root .ch:hover .hd{animation:none;transform:translateY(-1px)}
+.root .ch.say .bub{animation:sayc_foot 7s steps(1) infinite;animation-delay:var(--d)}
+@keyframes sayc_foot{0%,42%{opacity:1}43%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.root .ch *{animation:none!important}}
+
+
+/* ---- Footer.overrides.css ---- */
+/* Hand-written additions to the FooterCrowd1 artboard (appended by scripts/dc2react.mjs). */
+
+/* The crowd cheers: every character jumps now and then, staggered so a wave runs through
+   the crowd. `translate` is separate from the bob's `transform`, so both play together. */
+.root .ch .bd {
+  animation:
+    cbob_foot var(--b) steps(2) infinite,
+    cheer_foot 6.4s steps(1) infinite;
+  animation-delay: calc(var(--d) * -1), calc(var(--d) * -1.6);
+}
+.root .ch.back .bd {
+  animation-duration: var(--b), 7.6s;
+}
+@keyframes cheer_foot {
+  0%, 6%, 100% { translate: 0 0; }
+  2% { translate: 0 -3px; }
+  4% { translate: 0 -1px; }
+}
+
+/* Bubbles show above the crowd, and the pointer finds every character. */
+.root .crowd { cursor: default; }
+.root .ch { pointer-events: bounding-box; }
+
+/* Speech bubbles at about half their drawn size: full size they cover the text above the crowd.
+   `scale` is separate from the bubble's show/hide `transform`, so both apply. */
+.root .ch .bub {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  scale: 0.55;
+}
+
+/* Clicked: a big hop and the character's speech bubble. */
+.root .ch.poked .bd {
+  animation: hop_foot 0.5s steps(3) 2;
+}
+.root .ch.poked .bub {
+  opacity: 1;
+  transform: none;
+  animation: none;
+}
+
+/* Reduced motion: no jumping, but the crowd still breathes and blinks gently. */
+@media (prefers-reduced-motion: reduce) {
+  .root .ch .bd {
+    animation: cbob_foot var(--b) steps(2) infinite !important;
+    animation-delay: calc(var(--d) * -1) !important;
+  }
+  .root .ch .ey {
+    animation: blink_foot 4.2s steps(1) infinite !important;
+    animation-delay: calc(var(--d) * -2) !important;
+  }
+}
+
+/* Phones: a shorter stage, so the crowd shows several whole characters instead of two giant
+   cropped faces (the 1440-wide crowd is centred and cropped to the screen width). */
+@media (max-width: 700px) {
+  .root .ab.fa {
+    /* the artboard's fixed 960px desktop height outranks its own phone rule */
+    height: auto;
+    min-height: 0;
+    padding-bottom: 236px;
+  }
+  .root .fa .hd2 {
+    padding-top: 100px;
+  }
+  .root .fa .crowd {
+    height: 236px;
+  }
+  .root .fa .huge {
+    font-size: clamp(56px, 18vw, 80px);
+  }
+  .root .fa .acts {
+    gap: 18px 24px;
+  }
+}
+
+/* Phones: the crowd is cropped to the screen, so the automatic bubbles of the two talkers land
+   half off the edge. Bubbles show when a character is tapped instead. */
+@media (max-width: 700px) {
+  .root .ch.say:not(.poked) .bub {
+    animation: none;
+    opacity: 0;
+  }
+}

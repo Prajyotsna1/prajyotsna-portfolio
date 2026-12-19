@@ -1,0 +1,84 @@
+/* Hand-written additions to the FooterCrowd1 artboard (appended by scripts/dc2react.mjs). */
+
+/* The crowd cheers: every character jumps now and then, staggered so a wave runs through
+   the crowd. `translate` is separate from the bob's `transform`, so both play together. */
+.root .ch .bd {
+  animation:
+    cbob_foot var(--b) steps(2) infinite,
+    cheer_foot 6.4s steps(1) infinite;
+  animation-delay: calc(var(--d) * -1), calc(var(--d) * -1.6);
+}
+.root .ch.back .bd {
+  animation-duration: var(--b), 7.6s;
+}
+@keyframes cheer_foot {
+  0%, 6%, 100% { translate: 0 0; }
+  2% { translate: 0 -3px; }
+  4% { translate: 0 -1px; }
+}
+
+/* Bubbles show above the crowd, and the pointer finds every character. */
+.root .crowd { cursor: default; }
+.root .ch { pointer-events: bounding-box; }
+
+/* Speech bubbles at about half their drawn size: full size they cover the text above the crowd.
+   `scale` is separate from the bubble's show/hide `transform`, so both apply. */
+.root .ch .bub {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  scale: 0.55;
+}
+
+/* Clicked: a big hop and the character's speech bubble. */
+.root .ch.poked .bd {
+  animation: hop_foot 0.5s steps(3) 2;
+}
+.root .ch.poked .bub {
+  opacity: 1;
+  transform: none;
+  animation: none;
+}
+
+/* Reduced motion: no jumping, but the crowd still breathes and blinks gently. */
+@media (prefers-reduced-motion: reduce) {
+  .root .ch .bd {
+    animation: cbob_foot var(--b) steps(2) infinite !important;
+    animation-delay: calc(var(--d) * -1) !important;
+  }
+  .root .ch .ey {
+    animation: blink_foot 4.2s steps(1) infinite !important;
+    animation-delay: calc(var(--d) * -2) !important;
+  }
+}
+
+/* Phones: a shorter stage, so the crowd shows several whole characters instead of two giant
+   cropped faces (the 1440-wide crowd is centred and cropped to the screen width). */
+@media (max-width: 700px) {
+  .root .ab.fa {
+    /* the artboard's fixed 960px desktop height outranks its own phone rule */
+    height: auto;
+    min-height: 0;
+    padding-bottom: 236px;
+  }
+  .root .fa .hd2 {
+    padding-top: 100px;
+  }
+  .root .fa .crowd {
+    height: 236px;
+  }
+  .root .fa .huge {
+    font-size: clamp(56px, 18vw, 80px);
+  }
+  .root .fa .acts {
+    gap: 18px 24px;
+  }
+}
+
+/* Phones: the crowd is cropped to the screen, so the automatic bubbles of the two talkers land
+   half off the edge. Bubbles show when a character is tapped instead. */
+@media (max-width: 700px) {
+  .root .ch.say:not(.poked) .bub {
+    animation: none;
+    opacity: 0;
+  }
+}

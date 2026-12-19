@@ -1,0 +1,125 @@
+:root {
+  --ink: #120c3a;
+  --navy: #1b1452;
+  --indigo: #2a1e7a;
+  --violet: #3b2a9a;
+  --cream: #fff6ee;
+  --pink: #ffb3d9;
+  --pink-hot: #ff6fb5;
+  --coin: #ffe48a;
+  --lilac: #e7defe;
+  --font-pixel: 'Pixelify Sans', sans-serif;
+  --font-body: 'Inter Tight', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --nav-h: 82px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Each section leaves room for the floating nav itself, so jumps land on its top edge. */
+  scroll-padding-top: 0;
+}
+
+/* Pixel-art scrollbar: square chunky thumb with bevels, dotted track, arrow buttons.
+   Mouse devices only: phones keep their own thin overlay bars, and swipe rows stay clean. */
+@media (hover: hover) and (pointer: fine) {
+  ::-webkit-scrollbar {
+    width: 18px;
+    height: 18px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: var(--ink);
+    background-image: linear-gradient(rgba(155, 140, 242, 0.22) 2px, transparent 2px);
+    background-size: 100% 8px;
+    border-left: 3px solid var(--indigo);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--pink-hot);
+    border: 3px solid var(--ink);
+    border-left-width: 6px;
+    box-shadow: inset 3px 3px 0 var(--pink), inset -3px -3px 0 #c2408a;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #ff8ac3;
+  }
+
+  ::-webkit-scrollbar-thumb:active {
+    background: var(--coin);
+    box-shadow: inset 3px 3px 0 #fff6c8, inset -3px -3px 0 #e0b84a;
+  }
+
+  ::-webkit-scrollbar-button:single-button {
+    display: block;
+    height: 18px;
+    background-color: var(--indigo);
+    background-repeat: no-repeat;
+    background-position: 6px center;
+    border-left: 3px solid var(--ink);
+  }
+
+  ::-webkit-scrollbar-button:single-button:vertical:decrement {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='6' shape-rendering='crispEdges'%3E%3Cpath fill='%23ffe48a' d='M3 0h2v2H3zM1 2h6v2H1zM0 4h8v2H0z'/%3E%3C/svg%3E");
+  }
+
+  ::-webkit-scrollbar-button:single-button:vertical:increment {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='6' shape-rendering='crispEdges'%3E%3Cpath fill='%23ffe48a' d='M0 0h8v2H0zM1 2h6v2H1zM3 4h2v2H3z'/%3E%3C/svg%3E");
+  }
+
+  ::-webkit-scrollbar-button:single-button:hover {
+    background-color: var(--violet);
+  }
+
+  ::-webkit-scrollbar-corner {
+    background: var(--ink);
+  }
+}
+
+/* Firefox has no pixel styling hooks, so it gets the same colours. */
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: var(--pink-hot) var(--ink);
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--navy);
+  color: var(--cream);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: var(--cream);
+}
+
+a:hover {
+  color: #ffd1ea;
+}
+
+button {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

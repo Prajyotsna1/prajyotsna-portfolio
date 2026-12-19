@@ -1,0 +1,50 @@
+.sprite {
+  display: block;
+}
+
+.bob {
+  animation: bob 1s steps(2) infinite;
+}
+
+.eyes {
+  animation: blink 3.8s steps(1) infinite;
+}
+
+.walkA {
+  animation: stepA 0.28s steps(1) infinite;
+}
+
+.walkB {
+  animation: stepB 0.28s steps(1) infinite;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes blink {
+  96% {
+    opacity: 0;
+  }
+}
+
+@keyframes stepA {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes stepB {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+}

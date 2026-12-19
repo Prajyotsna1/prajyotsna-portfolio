@@ -1,0 +1,158 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "AboutCartridge.dc.html": {
+      "expand": "fill",
+      "h": 1140,
+      "is_interactive": true,
+      "title": "Section · About",
+      "w": 1440,
+      "x": 2110,
+      "y": 1060
+    },
+    "Claw3dDeep.dc.html": {
+      "expand": "fill",
+      "h": 1420,
+      "is_interactive": true,
+      "title": "Section · Work",
+      "w": 1440,
+      "x": 2110,
+      "y": 2320
+    },
+    "Experience.dc.html": {
+      "expand": "fill",
+      "h": 1240,
+      "is_interactive": true,
+      "title": "Section · Experience",
+      "w": 1440,
+      "x": 2110,
+      "y": 3860
+    },
+    "Footer1.dc.html": {
+      "h": 880,
+      "w": 1440,
+      "x": 3630,
+      "y": 0
+    },
+    "Footer2.dc.html": {
+      "h": 900,
+      "w": 1440,
+      "x": 5150,
+      "y": 0
+    },
+    "Footer3.dc.html": {
+      "h": 880,
+      "w": 1440,
+      "x": 6670,
+      "y": 0
+    },
+    "Footer4.dc.html": {
+      "h": 1040,
+      "w": 1440,
+      "x": 8190,
+      "y": 0
+    },
+    "FooterCritters.dc.html": {
+      "h": 900,
+      "w": 1440,
+      "x": 9710,
+      "y": 0
+    },
+    "FooterCrowd1.dc.html": {
+      "h": 1024,
+      "w": 1440,
+      "x": 11310,
+      "y": -16
+    },
+    "FooterCrowd2.dc.html": {
+      "h": 900,
+      "w": 1440,
+      "x": 12750,
+      "y": 0
+    },
+    "HobbyNight.dc.html": {
+      "expand": "fill",
+      "h": 900,
+      "is_interactive": true,
+      "title": "Section · Hobbies",
+      "w": 1440,
+      "x": 2110,
+      "y": 5220
+    },
+    "HomeCartridge.dc.html": {
+      "expand": "fill",
+      "h": 940,
+      "is_interactive": true,
+      "title": "Section · Home",
+      "w": 1440,
+      "x": 2110,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 6540,
+      "is_interactive": true,
+      "title": "Portfolio site · desktop",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "MainM.dc.html": {
+      "expand": "fill",
+      "h": 7800,
+      "is_interactive": true,
+      "title": "Portfolio site · phone",
+      "w": 390,
+      "x": 1520,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-11T10:30:44Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "file": "Main.dc.html",
+    "view": "focused"
+  },
+  "noteOrder": [
+    "titleSite",
+    "noteSections"
+  ],
+  "notes": {
+    "noteSections": {
+      "text": "The site (left) stacks these five section files. Edit a section here and the site updates. Footer + contact comes next.",
+      "w": 360,
+      "x": 3630,
+      "y": 0
+    },
+    "titleSite": {
+      "kind": "title1",
+      "maxW": 3550,
+      "text": "One-page portfolio: Home · About · Work · Experience · Hobbies",
+      "w": 240,
+      "x": 0,
+      "y": -320
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "MainM.dc.html",
+    "HomeCartridge.dc.html",
+    "AboutCartridge.dc.html",
+    "Claw3dDeep.dc.html",
+    "Experience.dc.html",
+    "HobbyNight.dc.html",
+    "Footer1.dc.html",
+    "Footer2.dc.html",
+    "Footer3.dc.html",
+    "Footer4.dc.html",
+    "FooterCritters.dc.html",
+    "FooterCrowd1.dc.html",
+    "FooterCrowd2.dc.html"
+  ],
+  "pages": [],
+  "title": "Prajyotsna · Portfolio Site"
+}
