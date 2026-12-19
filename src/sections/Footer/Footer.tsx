@@ -5,12 +5,12 @@ import { FooterView } from './FooterView';
 
 /**
  * Your contact details: the email is copied by the "Let's talk" button and used by the email
- * icon. LinkedIn and GitHub are still placeholders.
+ * icon. LinkedIn is still a placeholder.
  */
 const CONTACT = {
   email: 'prajyotsna01@gmail.com',
   linkedin: '#',
-  github: '#',
+  github: 'https://github.com/Prajyotsna1',
 };
 
 interface State {
